@@ -70,15 +70,15 @@
 
 <div class="container">
 
-    <p class="last-updated">Last updated: July 2026 &nbsp;|&nbsp; Powered by Ramla Technologies</p>
+    <p class="last-updated">Last updated: July 2026 &nbsp;|&nbsp; Powered by Z Technologies</p>
 
     <div class="highlight">
         SafeTrip is a road safety crowdsourcing platform built for Nigerian travelers. We are committed to protecting your privacy and being transparent about how we handle your information.
     </div>
 
     <h2>1. Who We Are</h2>
-    <p>SafeTrip is developed and operated by <strong>Ramla Technologies</strong>, a Nigerian technology company focused on building solutions for real-world problems in Nigeria. SafeTrip is available as a website and an Android mobile application.</p>
-    <p>If you have any questions about this policy, contact us at: <a href="mailto:contact@ramlatechnologies.com">contact@ramlatechnologies.com</a></p>
+    <p>SafeTrip is developed and operated by <strong>Z Technologies</strong>, a Nigerian technology company focused on building solutions for real-world problems in Nigeria. SafeTrip is available as a website and an Android mobile application.</p>
+    <p>If you have any questions about this policy, contact us at: <a href="mailto:ztechnigeria@gmail.com">ztechnigeria@gmail.com</a></p>
 
     <h2>2. Information We Collect</h2>
     <p>We collect only the minimum information needed to operate the app:</p>
@@ -139,7 +139,7 @@
         <li>Withdraw consent for data processing at any time</li>
         <li>Lodge a complaint with the National Information Technology Development Agency (NITDA)</li>
     </ul>
-    <p>To exercise any of these rights, contact us at <a href="mailto:contact@ramlatechnologies.com">contact@ramlatechnologies.com</a> and we will respond within 30 days.</p>
+    <p>To exercise any of these rights, contact us at <a href="mailto:ztechnigeria@gmail.com">ztechnigeria@gmail.com</a> and we will respond within 30 days.</p>
 
     <h2>7. Children's Privacy</h2>
     <p>SafeTrip is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has submitted personal information through our app, please contact us and we will delete it promptly.</p>
@@ -160,14 +160,14 @@
     <p>If you have any questions, concerns, or requests regarding this Privacy Policy, please contact:</p>
     <ul>
         <li><strong>Company:</strong> Ramla Technologies</li>
-        <li><strong>Email:</strong> <a href="mailto:contact@ramlatechnologies.com">contact@ramlatechnologies.com</a></li>
+        <li><strong>Email:</strong> <a href="mailto:ztechnigeria@gmail.com">ztechnigeria@gmail.com</a></li>
         <li><strong>Country:</strong> Nigeria</li>
     </ul>
 
 </div>
 
 <footer>
-    &copy; 2026 Ramla Technologies. All rights reserved. &nbsp;|&nbsp; SafeTrip — Safer Roads For Every Nigerian Traveler
+    &copy; 2026 Z Technologies. All rights reserved. &nbsp;|&nbsp; SafeTrip — Safer Roads For Every Nigerian Traveler
 </footer>
 
 </body>
