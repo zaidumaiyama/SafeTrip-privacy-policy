@@ -160,7 +160,7 @@
     <p>If you have any questions, concerns, or requests regarding this Privacy Policy, please contact:</p>
     <ul>
         <li><strong>Company:</strong> Z Tech Solutions</li>
-        <li><strong>Email:</strong> <a href="mailto:safetripgeria@gmail.com">ztechnigeria@gmail.com</a></li>
+        <li><strong>Email:</strong> <a href="mailto:safetripgeria@gmail.com">ztechsolutions@gmail.com</a></li>
         <li><strong>Whatsapp:</strong> +2347038241246</li>
         <li><strong>Country:</strong> Nigeria</li>
     </ul>
